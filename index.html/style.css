@@ -1,0 +1,347 @@
+/* ===== ESTILOS GENERALES ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  background-image: url('vehiculo.jpg'); /* üí° aqu√≠ pondr√°s tu imagen */
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+}
+
+/* ===== CABECERA ===== */
+header {
+  background-color: #ff80ab; /* rosa */
+  padding: 15px 0;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 20px;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===== SECCI√ìN PRINCIPAL ===== */
+main {
+  background-color: rgba(255, 255, 255, 0.85);
+  margin: 40px auto;
+  width: 80%;
+  border-radius: 15px;
+  padding: 30px;
+}
+
+h1, h2 {
+  color: #e91e63;
+  text-align: derecha;
+}
+
+.bienvenida p {
+  text-align: derecha;
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+img {
+  display: block;
+  margin: 0 auto;
+  max-width: 90%;
+  border-radius: 10px;
+}
+
+/* ===== FORMULARIO ===== */
+form {
+  text-align: center;
+  margin-top: 20px;
+}
+
+input, textarea {
+  width: 80%;
+  padding: 8px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button {
+  background-color: #e91e63;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #c2185b;
+}
+
+/* ===== PIE DE P√ÅGINA ===== */
+footer {
+  background-color: #ff80ab;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+/* ===== SECCI”N AVANCES ===== */
+.contenedor-avances {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 30px;
+}
+
+.info-avances {
+  flex: 1.2;
+}
+
+.info-avances h1 {
+  color: #e91e63;
+  text-align: left;
+}
+
+.info-avances p {
+  font-size: 18px;
+  text-align: justify;
+  margin-bottom: 25px;
+}
+
+/* ===== TABLA ESTILIZADA ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+th {
+  background-color: #e91e63;
+  color: white;
+  text-transform: uppercase;
+  padding: 12px;
+  text-align: left;
+  letter-spacing: 1px;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+  background-color: #ffe4ec;
+  transition: 0.3s;
+}
+
+/* ===== IMAGEN DERECHA ===== */
+.imagen-avances {
+  flex: 0.9;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.imagen-avances img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+
+/* ===== BOT”N REGRESAR ===== */
+.boton-regresar {
+  display: block;
+  width: fit-content;
+  margin: 30px auto;
+  background-color: #e91e63;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.boton-regresar:hover {
+  background-color: #c2185b;
+}
+.img-izquierda {
+  float: left;              /* Mueve la imagen al centro */
+  width: 250px;             /* TamaÒo fijo */
+  height: auto;             /* Mantiene proporciÛn */
+  margin-right: 15px;       /* Espacio a la derecha de la imagen */
+  margin-bottom: 10px;      /* Espacio debajo */
+  border-radius: 8px;       /* Bordes suaves (opcional) */
+}
+
+/* Para que el texto no se monte en el footer ni otros elementos */
+section::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+/* ==== ESTILOS GENERALES ==== */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #2b2b2b;
+  margin: 0;
+  line-height: 1.6;
+
+  /* Fondo con imagen */
+  background-image: url('vehiculo.jpg'); /* ? cambia aquÌ el nombre del archivo */
+  background-size: cover;            /* La imagen cubre toda la pantalla */
+  background-position: center;       /* Centra la imagen */
+  background-attachment: fixed;      /* Efecto "parallax" al hacer scroll */
+}
+
+/* ==== ENCABEZADO ==== */
+header {
+  background: rgba(232, 62, 130, 0.5); /* Rosado pastel */
+  color: white;
+  text-align: center;
+  padding: 25px 10px;
+  border-bottom: 3px solid #ff80ab;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.9em;
+}
+
+/* ==== CONTENIDO PRINCIPAL ==== */
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  background: rgba(255, 255, 255, 0.85); /* Blanco transl˙cido para ver fondo */
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(232, 62, 140, 0.25);
+  backdrop-filter: blur(4px); /* efecto de desenfoque elegante */
+}
+
+/* ==== IMAGEN ==== */
+.img-izquierda {
+  float: left;
+  width: 260px;
+  height: auto;
+  margin-right: 20px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(232, 62, 140, 0.3);
+}
+
+section::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* ==== TÕTULOS ==== */
+h2 {
+  color: #ff80ab;
+  border-bottom: 2px solid #ff80ab;
+  padding-bottom: 6px;
+  margin-top: 25px;
+}
+
+h3 {
+  color: #ff80ab;
+  margin-top: 20px;
+}
+
+/* ==== LISTAS ==== */
+ul {
+  padding-left: 25px;
+}
+
+ul li {
+  margin-bottom: 10px;
+}
+
+/* ==== ENLACE DE VIDEO ==== */
+.video-link {
+  background-color: rgba(255, 224, 235, 0.9);
+  padding: 15px;
+  border-left: 5px solid #ff80ab;
+  margin-top: 25px;
+  border-radius: 8px;
+}
+
+.video-link a {
+  color: #c2185b;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.video-link a:hover {
+  text-decoration: underline;
+}
+
+/* ==== BOT”N ==== */
+button {
+  background-color: ;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 30px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #c2185b;
+}
+
+/* ==== PIE DE P¡GINA ==== */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: rgba(194, 24, 91, 0.9);
+  color: white;
+  margin-top: 40px;
+  border-top: 3px solid #ff80ab ;
+}
+
+.video-link a:hover {
+  text-decoration: underline;
+}
+
+/* ==== BOT”N ==== */
+button {
+  background-color: #ff80ab;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 30px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #c2185b;
+}
+
+/* ==== PIE DE P¡GINA ==== */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #ff80ab;
+  color: white;
+  margin-top: 40px;
+}

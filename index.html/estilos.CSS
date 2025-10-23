@@ -1,0 +1,95 @@
+/* ===== ESTILOS GENERALES ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333; 
+  background-image: url('tu_fondo.jpg'); /* 💡 aquí pondrás tu imagen */
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+}
+
+/* ===== CABECERA ===== */
+header {
+  background-color: #ff80ab; /* rosa */
+  padding: 15px 0;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 20px;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===== SECCIÓN PRINCIPAL ===== */
+main {
+  background-color: rgba(255, 255, 255, 0.85);
+  margin: 40px auto;
+  width: 80%;
+  border-radius: 15px;
+  padding: 30px;
+}
+
+h1, h2 {
+  color: #e91e63;
+  text-align: center;
+}
+
+.bienvenida p {
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+img {
+  display: block;
+  margin: 0 auto;
+  max-width: 90%;
+  border-radius: 10px;
+}
+
+/* ===== FORMULARIO ===== */
+form {
+  text-align: center;
+  margin-top: 20px;
+}
+
+input, textarea {
+  width: 80%;
+  padding: 8px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button {
+  background-color: #e91e63;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #c2185b;
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer {
+  background-color: #ff80ab;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
